@@ -1,4 +1,4 @@
-# 🏗️ Architecture & Implementation Details
+# Architecture & Implementation Details
 
 ## System Architecture
 
@@ -448,9 +448,3 @@ All code includes:
 - API documentation
 - Architecture diagrams
 - Setup guides
-
----
-
-**Built for Branch Technical Assessment**
-**Author**: CS Messaging Team
-**Version**: 1.0.0
