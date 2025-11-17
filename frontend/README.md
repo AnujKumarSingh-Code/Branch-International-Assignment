@@ -1,10 +1,10 @@
-# 🌿 Branch CS Messaging Web App
+# Branch CS Messaging Web App
 
 A comprehensive customer service messaging platform with real-time updates, AI-powered urgency detection, and intelligent message routing.
 
-## 📋 Features
+## Features
 
-### Core Features ✅
+### Core Features 
 - ✅ **Multi-Agent Support**: Multiple agents can log in simultaneously and handle messages
 - ✅ **Real-Time Updates**: WebSocket integration for instant message updates
 - ✅ **AI-Powered Urgency Detection**: NLP-based algorithm to prioritize messages
@@ -23,13 +23,7 @@ A comprehensive customer service messaging platform with real-time updates, AI-p
 - **NLP**: Natural language processing for urgency detection
 - **Architecture**: RESTful API + WebSocket for real-time features
 
-## 🚀 Quick Start
-
-### Prerequisites
-
-Before you begin, ensure you have the following installed:
-- **Node.js** (v14 or higher) - [Download here](https://nodejs.org/)
-- **npm** (comes with Node.js)
+## Quick Start
 
 ### Installation Steps
 
@@ -80,7 +74,7 @@ Before you begin, ensure you have the following installed:
    
    Open your browser and navigate to: http://localhost:3000
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 cs-messaging-app/
@@ -119,7 +113,7 @@ cs-messaging-app/
 └── README.md
 ```
 
-## 🎯 Usage Guide
+## Usage Guide
 
 ### Agent Login
 1. Open the application at http://localhost:3000
@@ -154,7 +148,7 @@ cs-messaging-app/
 3. Click "Send Message" to create a new message
 4. Watch it appear in real-time across all agent screens!
 
-## 🤖 AI Urgency Detection
+## AI Urgency Detection
 
 The system uses a sophisticated NLP algorithm to automatically detect message urgency:
 
@@ -174,7 +168,7 @@ The system uses a sophisticated NLP algorithm to automatically detect message ur
 - **Medium (20-39)**: Standard priority
 - **Low (0-19)**: General inquiries
 
-## 📊 API Endpoints
+## API Endpoints
 
 ### Messages
 - `GET /api/messages` - Get all messages (with filters)
@@ -259,40 +253,8 @@ Here's what to cover in your demo video:
    - Explain WebSocket integration
    - Show database schema
 
-## 🚧 Troubleshooting
 
-### Common Issues
-
-**Port already in use**
-```bash
-# Kill the process using port 3001
-lsof -ti:3001 | xargs kill -9
-
-# Or change the port in backend/.env
-PORT=3002
-```
-
-**Database not found**
-```bash
-# Run database initialization
-cd backend
-npm run init-db
-npm run seed
-```
-
-**Frontend can't connect to backend**
-- Ensure backend is running on port 3001
-- Check `frontend/.env` has correct API_URL
-- Check for CORS issues in browser console
-
-**CSV file not found during seeding**
-```bash
-# Ensure CSV is in the correct location
-mkdir -p data
-cp /path/to/GeneralistRails_Project_MessageData.csv data/
-```
-
-## 🔮 Future Enhancements
+## Future Enhancements
 
 Potential improvements for production:
 
@@ -327,14 +289,8 @@ Potential improvements for production:
    - Intent classification
    - Language translation
 
-## 📝 Notes
 
-- This is a demo application designed for evaluation purposes
-- Authentication is simplified for demo purposes
-- Uses SQLite for easy setup (recommended to use PostgreSQL in production)
-- All customer data is simulated/anonymized from the provided CSV
-
-## 👨‍💻 Development
+## Development
 
 ### Running in Development Mode
 
@@ -364,11 +320,3 @@ Backend:
 cd backend
 npm start
 ```
-
-## 📄 License
-
-This project was created as part of a technical assessment for Branch.
-
----
-
-**Built with ❤️ for Branch**
