@@ -56,7 +56,7 @@ Open http://localhost:3000 in your browser
 4. **Test Real-Time**: Use "Simulate Message" to send a test message
 5. **Search & Filter**: Try searching and filtering messages
 
-## 🎯 Key Features to Test
+##  Key Features to Test
 
 - ✅ Urgency detection (notice the color-coded dots)
 - ✅ Real-time updates (send a simulated message)
@@ -65,7 +65,7 @@ Open http://localhost:3000 in your browser
 - ✅ Customer profiles (view on the right panel)
 - ✅ Filters (filter by status or urgency)
 
-## 🆘 Need Help?
+##  Need Help?
 
 **Backend won't start?**
 - Make sure port 3001 is free
@@ -79,6 +79,3 @@ Open http://localhost:3000 in your browser
 - Make sure you ran `npm run seed` in the backend
 - Check that the CSV file exists in the data/ directory
 
-## 📚 Full Documentation
-
-See README.md for comprehensive documentation and API reference.
