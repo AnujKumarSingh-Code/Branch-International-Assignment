@@ -1,4 +1,4 @@
-# Branch CS Messaging Web App
+# AI-Powered Customer Service Messaging Platform
 
 A comprehensive customer service messaging platform with real-time updates, AI-powered urgency detection, and intelligent message routing.
 
